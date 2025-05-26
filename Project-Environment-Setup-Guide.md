@@ -20,7 +20,7 @@
 
 - プロジェクトオーナーにGitHubユーザー名を伝え、リポジトリへの招待を受けてください
 - 招待メールが届いたら、リンクをクリックして承認してください
-- リポジトリURL: https://github.com/gotoworks510/frog-members-hatchup
+- リポジトリURL: https://github.com/Frog-Creator-Production-Inc/frog-members-hatchup
 
 ### 3. GitHubの設定
 
